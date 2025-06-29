@@ -8,7 +8,7 @@ This package includes:
 
 ## Usage
 
-1. Scripts already contain your Client ID: Ov23li0VT0cftraYJEaO
+1. Replace `REPLACE_WITH_CLIENT_ID` in both scripts with your GitHub OAuth application's Client ID.
 2. Run the script:
    - PowerShell: `./TI-ULA_OAuth.ps1`
    - Python: `python tiula_auth.py`
